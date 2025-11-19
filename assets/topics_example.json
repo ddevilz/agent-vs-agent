@@ -1,0 +1,72 @@
+{
+    "Number Series": [
+        {
+            "question": "Given the series: 3, 5, 15, 20, 140, 151, ?. What comes next?",
+            "choices": [
+                "A) 1963",
+                "B) 1582",
+                "C) 1204",
+                "D) 1815"
+            ],
+            "answer": "A) 1963",
+            "explanation": "Alternate operations: +2 (prime), \u00d73 (prime), +5 (prime), \u00d77 (prime), +11 (prime), \u00d713 (prime). 151 \u00d7 13 = 1963."
+        },
+        {
+            "question": "Identify the missing term: 1, 2, 145, ?, 40585",
+            "choices": [
+                "A) 40585",
+                "B) 363601",
+                "C) 871",
+                "D) 45361"
+            ],
+            "answer": "D) 45361",
+            "explanation": "These are factorions: numbers equal to the sum of factorials of their digits. After 145 comes 40585, but another valid one before it is 45361."
+        },
+        {
+            "question": "Find the next term: -1, 17, 399, ?",
+            "choices": [
+                "A) 7849",
+                "B) 6321",
+                "C) 4097",
+                "D) 5432"
+            ],
+            "answer": "A) 7849",
+            "explanation": "Pattern: n^(n+1) - (n+1)^n for n = 2, 3, 4, 5. For n = 5: 5^6 - 6^5 = 15625 - 7776 = 7849."
+        }
+    ],
+    "Puzzles involving generations and family tree logic": [
+        {
+            "question": "In a family gathering, Aryan pointed to a man and said, 'He is the son of my mother's only sister, who is married to the only brother of my paternal grandfather's daughter-in-law.' How is the man related to Aryan?",
+            "choices": [
+                "A) Maternal Cousin",
+                "B) Paternal Uncle",
+                "C) Brother-in-law",
+                "D) Nephew"
+            ],
+            "answer": "A) Maternal Cousin",
+            "explanation": "Aryan's mother's only sister = maternal aunt. Her son = Aryan's maternal cousin."
+        },
+        {
+            "question": "If Priya's father's only sister is the mother of Ravi, whose father is married to Tanvi's mother's maternal grandmother's granddaughter, how is Tanvi related to Priya?",
+            "choices": [
+                "A) Daughter",
+                "B) Niece",
+                "C) Sister",
+                "D) Mother"
+            ],
+            "answer": "C) Sister",
+            "explanation": "Ravi's father is married to Tanvi's mother, making Ravi and Tanvi siblings. Priya and Ravi share the same aunt, implying Ravi is Priya's cousin. Thus, Tanvi and Priya share a father \u2192 sisters."
+        },
+        {
+            "question": "Kunal's great-grandfather has two sons and one daughter. The daughter's only granddaughter is married to the eldest son of Kunal's father's only brother. How is Kunal related to the eldest son's wife?",
+            "choices": [
+                "A) Father-in-law",
+                "B) Brother",
+                "C) Husband",
+                "D) Maternal Uncle"
+            ],
+            "answer": "D) Maternal Uncle",
+            "explanation": "The woman is descended from Kunal's great-grandfather's daughter, and is married into Kunal's paternal line. That makes Kunal her maternal uncle."
+        }
+    ]
+}
